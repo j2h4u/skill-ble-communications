@@ -10,6 +10,13 @@ Use this skill for BLE throughput investigations and designs, especially when a
 reported speed, disconnect, stall, or parameter change needs evidence across
 the stack. Do not use it for a generic BLE introduction or ordinary GATT CRUD.
 
+For substantial throughput investigations or designs, use the
+[independent workflow](references/independent-workflow.md) within the operating
+rules below. Test competing bottleneck explanations against negotiated link
+parameters and measured traffic. Accept a recommendation only when its evidence,
+bounded experiment, and success measure are explicit. Ordinary explanations and
+lookups need no team.
+
 ## Operating rules
 
 - Preserve user authority. Start with read-only inspection and a reproducible
