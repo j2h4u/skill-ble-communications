@@ -44,8 +44,11 @@ Ask an agent to use the skill when negotiated parameters, RF conditions, host
 or controller behavior, or transfer choices matter. For example:
 
 ```text
-$skill-ble-communications Diagnose why this BLE transfer stalls after connection.
+$ble-communications Diagnose why this BLE transfer stalls after connection.
 ```
+
+If you previously invoked `$skill-ble-communications`, use `$ble-communications`
+instead. Reload the skill after updating.
 
 The original Punch Through reading path includes the
 [throughput FAQ](https://punchthrough.com/ble-throughput-optimization-faq/),
